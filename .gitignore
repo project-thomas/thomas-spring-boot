@@ -1,27 +1,86 @@
-# Compiled class file
-*.class
+# Dependency Lock Files
+dependency-locks/
 
-# Log file
+# Build Output
+build/
+out/
+target/
+
+# IDE Files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Logs
 *.log
+logs/
 
-# BlueJ files
-*.ctxt
+# Runtime
+*.pid
+*.seed
+*.pid.lock
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+# Coverage Reports
+.nyc_output/
+coverage/
+*.lcov
 
-# Package Files #
-*.jar
-*.war
-*.nar
-*.ear
-*.zip
+# Dependency directories
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Secrets
+secrets.properties
+*.key
+*.pem
+*.p12
+*.keystore
+
+# Temporary Files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Archive Files
 *.tar.gz
+*.zip
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+# Eclipse
+.metadata/
+.workspace/
 
-# Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
-.kotlin/
+# Test Results
+test-results/
+test-output/
+/build-cache/
+/htmlReport/
+/.idea/
